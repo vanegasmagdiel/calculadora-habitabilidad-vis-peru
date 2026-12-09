@@ -18,6 +18,14 @@
     "simulación",
     "asequibilidad"
   ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/vanegasmagdiel/calculadora-habitabilidad-vis-peru/tree/f30caa3ddbf32081b861d38564cd8870c8642805",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
   "license": "MIT",
+  "publication_date": "2026-12-09",
   "access_right": "open"
 }
