@@ -1,9 +1,9 @@
 globalThis.publicacionVIS = {
-  "estado": "publicado-en-github",
+  "estado": "software-publicado-y-archivado",
   "versionPaquete": "0.2.0-rc.3",
   "versionMotor": "3.0.4",
-  "doiSoftware": null,
-  "doiConceptualSoftware": null,
+  "doiSoftware": "10.5281/zenodo.25024390",
+  "doiConceptualSoftware": "10.5281/zenodo.25024389",
   "doiProtocolo": null,
   "doiResultados": null,
   "doiArticulo": null,
