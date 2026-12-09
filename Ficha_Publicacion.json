@@ -1,5 +1,5 @@
 {
-  "estado": "publicado-en-github",
+  "estado": "software-publicado-y-archivado",
   "go": true,
   "versionPaquete": "0.2.0-rc.3",
   "versionMotor": "3.0.4",
@@ -7,8 +7,8 @@
   "urlRepositorio": "https://github.com/vanegasmagdiel/calculadora-habitabilidad-vis-peru",
   "commitArchivado": "f30caa3ddbf32081b861d38564cd8870c8642805",
   "tagArchivado": "v3.0.4",
-  "doiSoftware": null,
-  "doiConceptualSoftware": null,
+  "doiSoftware": "10.5281/zenodo.25024390",
+  "doiConceptualSoftware": "10.5281/zenodo.25024389",
   "doiProtocolo": null,
   "urlRegistroOSF": null,
   "doiResultados": null,
