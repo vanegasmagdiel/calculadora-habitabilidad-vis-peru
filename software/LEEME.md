@@ -16,12 +16,14 @@ El índice puede conservar la cifra si el campo editado corresponde a una regla 
 | `Instructivo_Calculadora_VIS_Peru_v3_0_4.pdf` | Lectura del cálculo en vivo y del resultado para expediente |
 | `fichas/Ejemplos_AB_v3_0_4.json` | Escenario B con A como base |
 | `PLAN_DE_SOLUCIONES_VIS_v3_0_4.md` | Diagnóstico, correcciones, pruebas y alcance |
-| `verificacion/` | Arnés, resultados de la suite y de la auditoría en ambos HTML, y evidencias CSV y PDF basadas en A |
+| `verificacion/` | Arnés, resultados de la suite y de la auditoría en ambos HTML, y evidencias CSV basadas en A |
 | `MANIFIESTO_SHA256.json` | Tamaño y huella de cada archivo |
 
 Incluye únicamente A y B como ejemplos. Se admiten fichas externas v2 y v3. Las dos ediciones operan localmente y los enlaces de referencia se abren por separado.
 
 ## Reproducir las pruebas
+
+El arnés genera los PDF de diagnóstico en la carpeta de evidencias indicada.
 
 Desde la carpeta descomprimida, con Python 3.11 o superior y Poppler (`pdftotext`):
 
