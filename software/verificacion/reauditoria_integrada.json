@@ -1,0 +1,394 @@
+[
+  {
+    "id": "R00",
+    "titulo": "Carga, errores y red",
+    "esperado": "Sin errores ni red",
+    "observado": "errores []; red []; 9.2 MB",
+    "veredicto": "OK",
+    "referencia": "regresión"
+  },
+  {
+    "id": "R01",
+    "titulo": "Ejemplo A",
+    "esperado": "67,0; perfil; 64,7–69,0",
+    "observado": "67.0; {'esp': 74.3, 'con': 69.4, 'ser': 72.2, 'ter': 57.3, 'dig': 83.3, 'com': 33.3}; [64.7, 69.0]",
+    "veredicto": "OK",
+    "referencia": "regresión"
+  },
+  {
+    "id": "R02",
+    "titulo": "Ejemplo B y diferencial",
+    "esperado": "97,0; +30,0; +3,6",
+    "observado": "97.0; Base A · AVN con dotación rezagada · Variación del índice piloto +30,0 puntos. Parque +3,6 m²/persona con igua",
+    "veredicto": "OK",
+    "referencia": "regresión"
+  },
+  {
+    "id": "R03",
+    "titulo": "A sin 3 rúbricas",
+    "esperado": "57,9–76,2",
+    "observado": "[57.9, 76.2]; Cobertura ponderada 81,7 % · 19 de 22 métricas del catálogo con dato.",
+    "veredicto": "OK",
+    "referencia": "G01"
+  },
+  {
+    "id": "R04",
+    "titulo": "B sin dato crítico",
+    "esperado": "Suspendido",
+    "observado": "None / None",
+    "veredicto": "OK",
+    "referencia": "G05"
+  },
+  {
+    "id": "R05",
+    "titulo": "B con 7 y 8 habitantes",
+    "esperado": "Intermedio / Brechas relevantes",
+    "observado": "Desempeño intermedio / Brechas relevantes",
+    "veredicto": "OK",
+    "referencia": "G04"
+  },
+  {
+    "id": "R06",
+    "titulo": "Expediente real A con cotejo completo",
+    "esperado": "67,0",
+    "observado": "67.0; «Cotejo declarado · Evaluador técnico · 2026-12-06 · Condiciones críticas, métricas y documentación administrativa»",
+    "veredicto": "OK",
+    "referencia": "regresión"
+  },
+  {
+    "id": "R07",
+    "titulo": "Topes AVN 23/24 de junio",
+    "esperado": "pending / pass",
+    "observado": "['pending'] / ['pass']",
+    "veredicto": "OK",
+    "referencia": "G02"
+  },
+  {
+    "id": "R08",
+    "titulo": "Ejemplo B en Entrega",
+    "esperado": "Bloqueado sin opción de recuperar",
+    "observado": "valor None; botón recuperar False",
+    "veredicto": "OK",
+    "referencia": "G03"
+  },
+  {
+    "id": "R09",
+    "titulo": "Ficha v2",
+    "esperado": "Importa, 97,0",
+    "observado": "«Ficha restaurada con su base. Importada desde v2. Guarda para añadir metadatos y verificar»; 97.0",
+    "veredicto": "OK",
+    "referencia": "compat."
+  },
+  {
+    "id": "R10",
+    "titulo": "Ficha v3.0 con «No aplica»",
+    "esperado": "Retira y avisa",
+    "observado": "Ficha restaurada. Motor o corte de origen distinto. Se aplican los criterios de v3.0.4. Las exclusiones manuales antiguas se retir",
+    "veredicto": "OK",
+    "referencia": "G01"
+  },
+  {
+    "id": "R11",
+    "titulo": "Impresión",
+    "esperado": "Proyecto, ámbito, motor 3.0.4",
+    "observado": "True, True, True",
+    "veredicto": "OK",
+    "referencia": "F09"
+  },
+  {
+    "id": "H01a",
+    "titulo": "H01 · folio «7»",
+    "esperado": "Aceptado",
+    "observado": "valor 67.0; issues []",
+    "veredicto": "OK",
+    "referencia": "H01"
+  },
+  {
+    "id": "H01b",
+    "titulo": "H01 · folio «11»",
+    "esperado": "Aceptado",
+    "observado": "valor 67.0; issues []",
+    "veredicto": "OK",
+    "referencia": "H01"
+  },
+  {
+    "id": "H01c",
+    "titulo": "H01 · folio «22»",
+    "esperado": "Aceptado",
+    "observado": "valor 67.0; issues []",
+    "veredicto": "OK",
+    "referencia": "H01"
+  },
+  {
+    "id": "H01d",
+    "titulo": "H01 · folio «EXP-17»",
+    "esperado": "Aceptado",
+    "observado": "valor 67.0; issues []",
+    "veredicto": "OK",
+    "referencia": "H01"
+  },
+  {
+    "id": "H01e",
+    "titulo": "H01 · mensaje por componente",
+    "esperado": "Tres mensajes distintos (título, fecha, referencia)",
+    "observado": "['Indica el título o tipo de documento.', 'Indica una fecha válida y hasta hoy en formato AAAA-MM-DD.', 'Indica el folio numérico o una referencia identificable.']",
+    "veredicto": "OK",
+    "referencia": "H01"
+  },
+  {
+    "id": "H02a",
+    "titulo": "H02 · declaración con rol, fecha y alcance en la ficha",
+    "esperado": "Cuatro campos",
+    "observado": "{'review': 'yes', 'reviewRole': 'tecnico', 'reviewDate': '2026-12-06', 'reviewScope': 'integral'}",
+    "veredicto": "OK",
+    "referencia": "H02"
+  },
+  {
+    "id": "H02b",
+    "titulo": "H02 · reabrir ficha propia",
+    "esperado": "Antecedente visible; índice pendiente",
+    "observado": "valor None; «Antecedente importado · Evaluador técnico · 2026-12-06 · Condiciones críticas, métricas y »",
+    "veredicto": "OK",
+    "referencia": "H02"
+  },
+  {
+    "id": "H02c",
+    "titulo": "H02 · nuevo cotejo tras importar",
+    "esperado": "Índice 67,0",
+    "observado": "67.0",
+    "veredicto": "OK",
+    "referencia": "H02"
+  },
+  {
+    "id": "H02d",
+    "titulo": "H02 · CSV registra el cotejo",
+    "esperado": "Fila «Cotejo declarado»",
+    "observado": "['\"Resultado\";\"\";\"Cotejo declarado\";\"\";\"\";\"\";\"\";\"\";\"Declarado por el evaluador\";\"\";\"Evaluador técnico · 2026-12-06 · Condiciones críticas, m",
+    "veredicto": "OK",
+    "referencia": "H02"
+  },
+  {
+    "id": "H03a",
+    "titulo": "H03 · ficha v3.0.1 real con origin example",
+    "esperado": "Ofrece registrar como expediente nuevo",
+    "observado": "botón True; «ar esta ficha como expediente nuevo. La declaración importada queda como antecedente y debes cotejar de nuevo.»",
+    "veredicto": "OK",
+    "referencia": "H03"
+  },
+  {
+    "id": "H03b",
+    "titulo": "H03 · guardar antes de resolver el origen",
+    "esperado": "Bloqueado",
+    "observado": "Revisa la marca de origen y registra el expediente antes de guardar con el motor actual.",
+    "veredicto": "OK",
+    "referencia": "H03"
+  },
+  {
+    "id": "H03c",
+    "titulo": "H03 · registrar y cotejar",
+    "esperado": "Índice 67,0; origen vacío",
+    "observado": "67.0; origen «»",
+    "veredicto": "OK",
+    "referencia": "H03"
+  },
+  {
+    "id": "H03d",
+    "titulo": "H03 · ficha con señal didáctica (ámbito «hipotético»)",
+    "esperado": "Sin opción de recuperar",
+    "observado": "botón False; valor None",
+    "veredicto": "OK",
+    "referencia": "H03"
+  },
+  {
+    "id": "X04a",
+    "titulo": "OBS · editar usable después del cotejo",
+    "esperado": "Declaración invalidada",
+    "observado": "review «»; valor None",
+    "veredicto": "OK",
+    "referencia": "X04/X05"
+  },
+  {
+    "id": "X04b",
+    "titulo": "OBS · editar ev_area después del cotejo",
+    "esperado": "Declaración invalidada",
+    "observado": "review «»; valor None",
+    "veredicto": "OK",
+    "referencia": "X04/X05"
+  },
+  {
+    "id": "X05",
+    "titulo": "OBS · editar legal_license después del cotejo",
+    "esperado": "Declaración invalidada",
+    "observado": "review «»; valor None",
+    "veredicto": "OK",
+    "referencia": "X04/X05"
+  },
+  {
+    "id": "Y01",
+    "titulo": "Fecha de cotejo anterior a la fecha de los documentos (2026-11-01 frente a 2026-12-01)",
+    "esperado": "Rechazar un cotejo de documentos aún inexistentes",
+    "observado": "valor None; «Completa rol, fecha y alcance. Confirma el cotejo después de revisar los datos y»",
+    "veredicto": "OK",
+    "referencia": "Y01"
+  },
+  {
+    "id": "Y02",
+    "titulo": "Fecha de cotejo futura",
+    "esperado": "Rechazada",
+    "observado": "valor None; «Completa rol, fecha y alcance. Confirma el cotejo después de revisar l»",
+    "veredicto": "OK",
+    "referencia": "H02"
+  },
+  {
+    "id": "Y03",
+    "titulo": "Confirmar antes de completar rol, fecha y alcance",
+    "esperado": "Confirmación anulada; exige confirmar al final",
+    "observado": "review «»; valor None",
+    "veredicto": "OBS",
+    "referencia": "H02 uso"
+  },
+  {
+    "id": "Y04",
+    "titulo": "Folio «0»",
+    "esperado": "Límite: un folio numérico cualquiera se admite",
+    "observado": "valor 67.0",
+    "veredicto": "OBS",
+    "referencia": "H01 límite"
+  },
+  {
+    "id": "Y05",
+    "titulo": "Base real A fijada con cotejo y escenario real B cotejado",
+    "esperado": "+30,0 y +3,6",
+    "observado": "Base Caso real A · Variación del índice piloto +30,0 puntos. Parque +3,6 m²/persona con igual ámbito, periodo y població",
+    "veredicto": "OK",
+    "referencia": "H02 (T43 del autor)"
+  },
+  {
+    "id": "Y06",
+    "titulo": "Ficha con base real importada",
+    "esperado": "Base por cotejar; diferencial suspendido; exportar base visible",
+    "observado": "«Base Caso real B · La base importada requiere un nuevo cotejo. Expórtala para revisarla y »; exportar base True",
+    "veredicto": "OK",
+    "referencia": "H02"
+  },
+  {
+    "id": "Y07",
+    "titulo": "Flujo de recotejo de base: exportar base, cotejar, fijar, cargar escenario con «Conservar la base»",
+    "esperado": "Diferencial recuperado (0,0 entre B y B)",
+    "observado": "Base Caso real B · Variación del índice piloto 0,0 puntos. Parque 0,0 m²/persona con igual ámbito, periodo y población u",
+    "veredicto": "OK",
+    "referencia": "H02 flujo"
+  },
+  {
+    "id": "Y08",
+    "titulo": "Editar escenario después de fijar la base",
+    "esperado": "Escenario sin cotejo; base conserva el suyo",
+    "observado": "«Base Caso real A · Se requieren dos índices completos para calcular la variación. Parque 0,0 m²/pers»; valor None",
+    "veredicto": "OBS",
+    "referencia": "H02"
+  },
+  {
+    "id": "Z01",
+    "titulo": "Y01 · cotejo el mismo día del documento más reciente",
+    "esperado": "Aceptado (67,0)",
+    "observado": "67.0; «»",
+    "veredicto": "OK",
+    "referencia": "Y01"
+  },
+  {
+    "id": "Z02",
+    "titulo": "Y01 · tope IFM documentado después de la fecha del cotejo",
+    "esperado": "Bloqueado con fecha mínima 2026-12-05",
+    "observado": "valor None; «La fecha del cotejo debe ser igual o posterior a 2026-12-05 (documento más reciente).»",
+    "veredicto": "OK",
+    "referencia": "Y01"
+  },
+  {
+    "id": "Z03",
+    "titulo": "Y01 · documento con fecha futura",
+    "esperado": "Aviso de fecha futura; sin resultado",
+    "observado": "valor None; «El localizador más reciente tiene una fecha futura (2026-12-20). Corrige el documento registrado.»",
+    "veredicto": "OK",
+    "referencia": "Y01"
+  },
+  {
+    "id": "Z04",
+    "titulo": "Simulación sin cotejo: índice emitido vacío y simulación rotulada",
+    "esperado": "Índice «—»; tira «Simulación en vivo · 67,0»; bloque de simulación visible",
+    "observado": "índice «— / 100»; tira «Simulación en vivo · 67,0 / 100»; simulación «67,0 / 100» oculta=False",
+    "veredicto": "OK",
+    "referencia": "simulación"
+  },
+  {
+    "id": "Z05",
+    "titulo": "Simulación fuera del CSV y de la impresión",
+    "esperado": "Índice vacío en CSV; impresión sin «Simulación» ni 67,0",
+    "observado": "CSV: \"Resultado\";\"\";\"Índice piloto\";\"\";\"/100\";\"\";\"\";\"\";\"Sin índice global\";; impresión con «Simulación»=False; con «67,0»=False",
+    "veredicto": "OK",
+    "referencia": "simulación"
+  },
+  {
+    "id": "Z06",
+    "titulo": "Simulación con las seis condiciones críticas sin verificar",
+    "esperado": "Sin cifra mientras las condiciones críticas estén sin verificar, o advertencia en la tira",
+    "observado": "pendientes ['risk', 'structure', 'potable', 'sewage', 'electric', 'access']; tira «Condiciones críticas sin verificar (6)» · «»; simulación «»",
+    "veredicto": "OK",
+    "referencia": "Z1"
+  },
+  {
+    "id": "Z07",
+    "titulo": "Evento «change» aislado en área techada de A",
+    "esperado": "Recalcula; índice 67,0 y aviso de cifra estable",
+    "observado": "67.0; «Actualizado: Área techada normativa · m² · La cifra mostrada se mantiene.»",
+    "veredicto": "OK",
+    "referencia": "recálculo"
+  },
+  {
+    "id": "Z08",
+    "titulo": "B con área útil 40 m² (edición de teclado)",
+    "esperado": "96,6 según el plan",
+    "observado": "96.6; tira «Ejercicio en vivo · 96,6 / 100»",
+    "veredicto": "OK",
+    "referencia": "recálculo"
+  },
+  {
+    "id": "Z09",
+    "titulo": "Base cotejada y escenario en simulación",
+    "esperado": "Sin variación con la simulación",
+    "observado": "Base Caso real A · Se requieren dos índices completos para calcular la variación. Parque +3,6 m²/persona con i",
+    "veredicto": "OK",
+    "referencia": "simulación"
+  },
+  {
+    "id": "Y99",
+    "titulo": "Errores JS",
+    "esperado": "Ninguno",
+    "observado": "[]",
+    "veredicto": "OK",
+    "referencia": "regresión"
+  },
+  {
+    "id": "T01",
+    "titulo": "15/01/2027 · expediente 2026-11-20",
+    "esperado": "Histórico con aviso; índice 67,0",
+    "observado": "67.0; avisos ['Los resultados usan una referencia histórica de 2026. Actualiza las fuentes para trámites actuales.']",
+    "veredicto": "OK",
+    "referencia": "G02"
+  },
+  {
+    "id": "T02",
+    "titulo": "15/01/2027 · expediente 2027-01-10",
+    "esperado": "Cotejo pendiente",
+    "observado": "pendientes 8 de 8",
+    "veredicto": "OK",
+    "referencia": "G02"
+  },
+  {
+    "id": "T99",
+    "titulo": "Errores JS con reloj 2027",
+    "esperado": "Ninguno",
+    "observado": "[]",
+    "veredicto": "OK",
+    "referencia": "regresión"
+  }
+]

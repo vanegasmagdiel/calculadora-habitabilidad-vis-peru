@@ -1,0 +1,5 @@
+/dist/
+/evidencias_rehechas/
+/__pycache__/
+.DS_Store
+Thumbs.db

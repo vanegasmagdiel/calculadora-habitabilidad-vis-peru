@@ -1,0 +1,382 @@
+{
+  "configuracionesPesos": 64,
+  "vectoresPesosDistintos": 63,
+  "cambioConPesosEmparejados": [
+    28.32742038,
+    31.85553009
+  ],
+  "camposDistintos": [
+    {
+      "campo": "air",
+      "valorA": "75",
+      "valorB": "100",
+      "funcion": "Ventilación"
+    },
+    {
+      "campo": "bedrooms",
+      "valorA": "2",
+      "valorB": "3",
+      "funcion": "Ocupantes por dormitorio"
+    },
+    {
+      "campo": "built",
+      "valorA": "42",
+      "valorB": "50",
+      "funcion": "Control físico y descripción de la unidad"
+    },
+    {
+      "campo": "bus",
+      "valorA": "17",
+      "valorB": "9",
+      "funcion": "Tiempo a transporte"
+    },
+    {
+      "campo": "common",
+      "valorA": "90",
+      "valorB": "95",
+      "funcion": "Carga de vivienda y carga combinada"
+    },
+    {
+      "campo": "culture",
+      "valorA": "0.5",
+      "valorB": "1",
+      "funcion": "Pertinencia familiar"
+    },
+    {
+      "campo": "health",
+      "valorA": "28",
+      "valorB": "20",
+      "funcion": "Tiempo a salud"
+    },
+    {
+      "campo": "light",
+      "valorA": "75",
+      "valorB": "90",
+      "funcion": "Luz diurna"
+    },
+    {
+      "campo": "mob",
+      "valorA": "250",
+      "valorB": "145",
+      "funcion": "Indicador complementario de carga combinada"
+    },
+    {
+      "campo": "name",
+      "valorA": "A · AVN con dotación rezagada",
+      "valorB": "B · AVN con dotación operativa",
+      "funcion": "Identificación"
+    },
+    {
+      "campo": "noise",
+      "valorA": "0.5",
+      "valorB": "1",
+      "funcion": "Ruido y humedad"
+    },
+    {
+      "campo": "parkArea",
+      "valorA": "1800",
+      "valorB": "4500",
+      "funcion": "Parque por usuario"
+    },
+    {
+      "campo": "parkt",
+      "valorA": "18",
+      "valorB": "9",
+      "funcion": "Tiempo a parque"
+    },
+    {
+      "campo": "payment",
+      "valorA": "530",
+      "valorB": "590",
+      "funcion": "Carga de vivienda y carga combinada"
+    },
+    {
+      "campo": "places",
+      "valorA": "50",
+      "valorB": "95",
+      "funcion": "Cobertura de plazas"
+    },
+    {
+      "campo": "price",
+      "valorA": "124000",
+      "valorB": "132000",
+      "funcion": "Diagnóstico normativo y de acceso"
+    },
+    {
+      "campo": "priv",
+      "valorA": "0.5",
+      "valorB": "1",
+      "funcion": "Privacidad"
+    },
+    {
+      "campo": "saving",
+      "valorA": "4000",
+      "valorB": "4500",
+      "funcion": "Diagnóstico normativo y de acceso"
+    },
+    {
+      "campo": "school",
+      "valorA": "22",
+      "valorB": "14",
+      "funcion": "Tiempo a escuela"
+    },
+    {
+      "campo": "service",
+      "valorA": "0.5",
+      "valorB": "1",
+      "funcion": "Confiabilidad de instalaciones"
+    },
+    {
+      "campo": "shared",
+      "valorA": "0.5",
+      "valorB": "1",
+      "funcion": "Espacio colectivo"
+    },
+    {
+      "campo": "temp",
+      "valorA": "70",
+      "valorB": "87",
+      "funcion": "Confort térmico"
+    },
+    {
+      "campo": "upkeep",
+      "valorA": "0",
+      "valorB": "1",
+      "funcion": "Mantenimiento"
+    },
+    {
+      "campo": "usable",
+      "valorA": "35",
+      "valorB": "43",
+      "funcion": "Área útil por persona"
+    },
+    {
+      "campo": "utilities",
+      "valorA": "120",
+      "valorB": "118",
+      "funcion": "Carga de vivienda y carga combinada"
+    },
+    {
+      "campo": "waterh",
+      "valorA": "16",
+      "valorB": "24",
+      "funcion": "Disponibilidad de agua"
+    }
+  ],
+  "contribuciones": [
+    {
+      "id": "esp",
+      "nombre": "Espacio y privacidad",
+      "peso": 20,
+      "puntajeA": 74.30555556,
+      "puntajeB": 96.52777778,
+      "aporte": 4.44444444,
+      "metricas": [
+        {
+          "id": "area",
+          "nombre": "Superficie útil por persona",
+          "puntajeA": 72.91666667,
+          "puntajeB": 89.58333333,
+          "aporte": 1.11111111
+        },
+        {
+          "id": "occ",
+          "nombre": "Ocupantes por dormitorio",
+          "puntajeA": 100,
+          "puntajeB": 100,
+          "aporte": 0
+        },
+        {
+          "id": "priv",
+          "nombre": "Privacidad y funcionalidad",
+          "puntajeA": 50,
+          "puntajeB": 100,
+          "aporte": 3.33333333
+        }
+      ]
+    },
+    {
+      "id": "con",
+      "nombre": "Confort y salubridad",
+      "peso": 15,
+      "puntajeA": 69.44444444,
+      "puntajeB": 96.66666667,
+      "aporte": 4.08333333,
+      "metricas": [
+        {
+          "id": "temp",
+          "nombre": "Horas ocupadas en zona de confort",
+          "puntajeA": 77.77777778,
+          "puntajeB": 96.66666667,
+          "aporte": 0.70833333
+        },
+        {
+          "id": "light",
+          "nombre": "Ambientes evaluados con luz diurna suficiente",
+          "puntajeA": 75,
+          "puntajeB": 90,
+          "aporte": 0.5625
+        },
+        {
+          "id": "air",
+          "nombre": "Ambientes con ventilación verificada",
+          "puntajeA": 75,
+          "puntajeB": 100,
+          "aporte": 0.9375
+        },
+        {
+          "id": "noise",
+          "nombre": "Ruido, humedad y control ambiental",
+          "puntajeA": 50,
+          "puntajeB": 100,
+          "aporte": 1.875
+        }
+      ]
+    },
+    {
+      "id": "ser",
+      "nombre": "Servicios y operación",
+      "peso": 20,
+      "puntajeA": 72.22222222,
+      "puntajeB": 100,
+      "aporte": 5.55555556,
+      "metricas": [
+        {
+          "id": "waterh",
+          "nombre": "Disponibilidad de agua",
+          "puntajeA": 66.66666667,
+          "puntajeB": 100,
+          "aporte": 2.22222222
+        },
+        {
+          "id": "service",
+          "nombre": "Confiabilidad y gestión de instalaciones",
+          "puntajeA": 50,
+          "puntajeB": 100,
+          "aporte": 3.33333333
+        },
+        {
+          "id": "waste",
+          "nombre": "Manejo seguro de residuos",
+          "puntajeA": 100,
+          "puntajeB": 100,
+          "aporte": 0
+        }
+      ]
+    },
+    {
+      "id": "ter",
+      "nombre": "Entorno y equipamientos",
+      "peso": 20,
+      "puntajeA": 57.3315791,
+      "puntajeB": 99.16666667,
+      "aporte": 8.36701751,
+      "metricas": [
+        {
+          "id": "park",
+          "nombre": "Parque público operativo por usuario",
+          "puntajeA": 40,
+          "puntajeB": 100,
+          "aporte": 2
+        },
+        {
+          "id": "parkt",
+          "nombre": "Tiempo hasta parque de uso público",
+          "puntajeA": 55.55555556,
+          "puntajeB": 100,
+          "aporte": 1.48148148
+        },
+        {
+          "id": "school",
+          "nombre": "Tiempo hasta escuela pertinente",
+          "puntajeA": 68.18181818,
+          "puntajeB": 100,
+          "aporte": 1.06060606
+        },
+        {
+          "id": "health",
+          "nombre": "Tiempo hasta atención primaria",
+          "puntajeA": 71.42857143,
+          "puntajeB": 100,
+          "aporte": 0.95238095
+        },
+        {
+          "id": "bus",
+          "nombre": "Tiempo hasta transporte regular",
+          "puntajeA": 58.82352941,
+          "puntajeB": 100,
+          "aporte": 1.37254902
+        },
+        {
+          "id": "cap",
+          "nombre": "Cobertura del equipamiento crítico",
+          "puntajeA": 50,
+          "puntajeB": 95,
+          "aporte": 1.5
+        }
+      ]
+    },
+    {
+      "id": "dig",
+      "nombre": "Dignidad y asequibilidad",
+      "peso": 15,
+      "puntajeA": 83.33333333,
+      "puntajeB": 100,
+      "aporte": 2.5,
+      "metricas": [
+        {
+          "id": "burden",
+          "nombre": "Carga de vivienda y servicios",
+          "puntajeA": 100,
+          "puntajeB": 100,
+          "aporte": 0
+        },
+        {
+          "id": "tenure",
+          "nombre": "Seguridad de tenencia",
+          "puntajeA": 100,
+          "puntajeB": 100,
+          "aporte": 0
+        },
+        {
+          "id": "culture",
+          "nombre": "Accesibilidad y pertinencia familiar",
+          "puntajeA": 50,
+          "puntajeB": 100,
+          "aporte": 2.5
+        }
+      ]
+    },
+    {
+      "id": "com",
+      "nombre": "Comunidad y continuidad",
+      "peso": 10,
+      "puntajeA": 33.33333333,
+      "puntajeB": 83.33333333,
+      "aporte": 5,
+      "metricas": [
+        {
+          "id": "shared",
+          "nombre": "Espacio colectivo usable e inclusivo",
+          "puntajeA": 50,
+          "puntajeB": 100,
+          "aporte": 1.66666667
+        },
+        {
+          "id": "voice",
+          "nombre": "Participación y acuerdos",
+          "puntajeA": 50,
+          "puntajeB": 50,
+          "aporte": 0
+        },
+        {
+          "id": "upkeep",
+          "nombre": "Gestión y mantenimiento barrial",
+          "puntajeA": 0,
+          "puntajeB": 100,
+          "aporte": 3.33333333
+        }
+      ]
+    }
+  ]
+}

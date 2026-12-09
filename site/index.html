@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Escenarios exploratorios de habitabilidad y vivienda de interés social en el Perú.">
+<title>Escenarios de habitabilidad VIS Perú</title>
+<link rel="stylesheet" href="estilos.css">
+<script defer src="datos.js"></script>
+<script defer src="publicacion.js"></script>
+<script defer src="visor.js"></script>
+</head>
+<body>
+<a class="skip" href="#comparar">Saltar a la comparación</a>
+<header class="mast">
+  <div class="wrap">
+    <div class="identity">
+      <a href="./" class="brand">Habitabilidad VIS <span>Perú</span></a>
+      <nav aria-label="Secciones">
+        <a href="#comparar">Escenarios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#fuentes">Archivos</a>
+      </nav>
+    </div>
+    <div class="intro">
+      <p class="context" id="estado">Paquete preliminar</p>
+      <h1>Escenarios de habitabilidad</h1>
+      <p>Compara dotación, condiciones de vivienda y costos en las corridas A y B del estudio. Los datos corresponden a un ejercicio hipotético.</p>
+      <a class="button" href="calculadora/index.html">Abrir la calculadora</a>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="contenido">
+  <section id="comparar" aria-labelledby="comparar-titulo">
+    <div class="section-intro">
+      <div><h2 id="comparar-titulo">Comparar con la base A</h2><p id="controles"></p></div>
+      <label for="escenario">Escenario<select id="escenario"></select></label>
+    </div>
+    <p class="context-detail" id="cambio" aria-live="polite"></p>
+    <div class="key-grid" id="resumen" aria-label="Indicadores de comparación"></div>
+    <div class="chart-panel">
+      <div class="section-intro">
+        <div><h3>Indicadores físicos</h3><p id="unidad"></p></div>
+        <label for="indicador">Indicador<select id="indicador"></select></label>
+      </div>
+      <div id="grafico" role="img"></div>
+    </div>
+    <div class="data-grid">
+      <div class="panel">
+        <h3>Puntaje por dimensión</h3>
+        <div class="scroll" tabindex="0" role="region" aria-label="Puntaje por dimensión">
+        <table><caption class="sr">Puntaje por dimensión sobre 100</caption><thead><tr><th scope="col">Dimensión</th><th scope="col">Base A</th><th scope="col">Escenario</th></tr></thead><tbody id="dimensiones"></tbody></table>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Gasto mensual del hogar</h3>
+        <div class="scroll" tabindex="0" role="region" aria-label="Gasto mensual del hogar">
+        <table><caption class="sr">Importes mensuales en soles</caption><thead><tr><th scope="col">Componente</th><th scope="col">Base A</th><th scope="col">Escenario</th></tr></thead><tbody id="costos"></tbody></table>
+        </div>
+        <p class="method-note">La movilidad se informa en la carga combinada y queda fuera del índice VIS.</p>
+      </div>
+    </div>
+    <details class="panel">
+      <summary>Ver las 22 métricas y el rango de sensibilidad</summary>
+      <p id="sensibilidad"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Detalle de las 22 métricas">
+      <table><caption class="sr">Valores de entrada y puntajes de las métricas</caption><thead><tr><th scope="col">Métrica</th><th scope="col">Base A</th><th scope="col">Escenario</th><th scope="col">Puntaje del escenario</th></tr></thead><tbody id="metricas"></tbody></table>
+      </div>
+    </details>
+  </section>
+  <section id="proyectos" aria-labelledby="proyectos-titulo">
+    <h2 id="proyectos-titulo">Aplicación a proyectos</h2>
+    <p>Escenarios previstos para el protocolo. Cada comparación con expedientes reales requiere verificación documental o medición.</p>
+    <dl class="project-list">
+      <div><dt>Primera vivienda joven</dt><dd>Comparar cuota inicial, carga mensual e ingreso residual según perfil del hogar y modalidad.</dd></div>
+      <div><dt>Collique</dt><dd>Contrastar una misma ocupación proyectada con distintas capacidades de redes, parques y equipamientos.</dd></div>
+      <div><dt>PREVI y Huaycán</dt><dd>Evaluar ampliación por etapas, área útil, ventilación y servicios de la vivienda progresiva.</dd></div>
+      <div><dt>Wasiymi</dt><dd>Comparar horas ocupadas en confort y costos para alternativas de envolvente rural.</dd></div>
+    </dl>
+    <p class="method-note">La evidencia examinada es insuficiente para emitir un índice global de los cuatro casos.</p>
+  </section>
+  <section id="fuentes" aria-labelledby="fuentes-titulo">
+    <h2 id="fuentes-titulo">Archivos y referencias</h2>
+    <ul class="files">
+      <li><a href="resultados.csv" download>Resultados CSV</a></li>
+      <li><a href="resultados.json" download>Resultados JSON</a></li>
+      <li><a href="Ejemplos_AB_v3_0_4.json" download>Ficha original A y B</a></li>
+      <li><a href="enaho_2025.json" download>Resultados agregados ENAHO 2025</a></li>
+      <li><a href="trazabilidad_ab.json" download>Entradas y aportes de A y B</a></li>
+      <li><a href="sensibilidad_emparejada.csv" download>Descargar las 64 corridas de sensibilidad</a>. Son 63 vectores de pesos distintos, incluido el vector base.</li>
+      <li><a href="figuras/figura_1.png" download>Cronología documental</a></li>
+      <li><a href="figuras/figura_2.png" download>Figura de indicadores físicos</a></li>
+      <li><a href="figuras/figura_3.png" download>Figura de asequibilidad</a></li>
+    </ul>
+    <p id="version"></p>
+    <dl class="identifiers" id="identificadores"></dl>
+    <details><summary>Ver huellas de reproducción</summary><dl id="huellas" class="hashes"></dl></details>
+  </section>
+  <noscript><p>Activa JavaScript para comparar escenarios. Los archivos CSV y JSON están disponibles en Archivos.</p></noscript>
+</main>
+<footer><div class="wrap">Copyright Dr. Magdiel Torres Vanegas – 2026 <p id="cita"></p><p id="licencia"></p></div></footer>
+</body>
+</html>

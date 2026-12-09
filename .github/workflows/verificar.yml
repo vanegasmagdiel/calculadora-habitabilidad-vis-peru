@@ -1,0 +1,19 @@
+name: Verificar cálculos y sitio
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproducir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Comprobar integridad y preparar visor
+        run: |
+          node tools/metadatos.mjs --check
+          node tools/reproducir.mjs --check --pages

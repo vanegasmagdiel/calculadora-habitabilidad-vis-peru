@@ -1,0 +1,7 @@
+id,tipo,indice,deltaIndice,cobertura,areaUtilPersona,ocupantesDormitorio,horasAgua,parquePorUsuario,coberturaEscolar,cargaVivienda,cargaConMovilidad
+A,hipotetico,67.02187137,0,100,8.75,2,16,2.4,50,27.40740741,36.66666667
+B,hipotetico,96.97222222,29.95035085,100,10.75,1.33333333,24,6,95,29.74074074,35.11111111
+A-parque,hipotetico,69.02187137,2,100,8.75,2,16,6,50,27.40740741,36.66666667
+A-plazas,hipotetico,68.52187137,1.5,100,8.75,2,16,2.4,95,27.40740741,36.66666667
+A-agua,hipotetico,69.2440936,2.22222222,100,8.75,2,24,2.4,50,27.40740741,36.66666667
+A-movilidad,hipotetico,67.02187137,0,100,8.75,2,16,2.4,50,27.40740741,32.77777778

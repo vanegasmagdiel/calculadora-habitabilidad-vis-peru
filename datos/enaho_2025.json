@@ -1,0 +1,1083 @@
+{
+  "quality": {
+    "valid": 33702,
+    "with_age_head": 33702,
+    "person_context": 106135,
+    "without_educ_25_34": 11,
+    "all": {
+      "n": 33702,
+      "estimate": {
+        "propia": [
+          74.03,
+          73.18,
+          74.87
+        ],
+        "pagada": [
+          68.54,
+          67.65,
+          69.44
+        ],
+        "invasion": [
+          4.91,
+          4.38,
+          5.44
+        ],
+        "plazos": [
+          0.57,
+          0.42,
+          0.72
+        ],
+        "alquilada": [
+          10.34,
+          9.73,
+          10.96
+        ],
+        "cedida": [
+          15.43,
+          14.77,
+          16.08
+        ],
+        "otra": [
+          0.21,
+          0.13,
+          0.28
+        ]
+      },
+      "eventos": {
+        "propia": 25493,
+        "pagada": 23843,
+        "invasion": 1506,
+        "plazos": 144,
+        "alquilada": 2987,
+        "cedida": 5167,
+        "otra": 55
+      }
+    },
+    "hogares_25_34": 3266,
+    "hogares_25_34_sin_educacion": 2,
+    "personas_25_34": 12335,
+    "agrupacion_estrato_una_upm": {
+      "14-6": "14-7"
+    },
+    "upm": 5359,
+    "estratos_agrupados": 144
+  },
+  "hogares": {
+    "18–24": {
+      "n": 517,
+      "estimate": {
+        "propia": [
+          25.95,
+          20.67,
+          31.23
+        ],
+        "pagada": [
+          24.25,
+          19.04,
+          29.47
+        ],
+        "invasion": [
+          1.7,
+          null,
+          null
+        ],
+        "plazos": [
+          0.0,
+          null,
+          null
+        ],
+        "alquilada": [
+          35.53,
+          29.59,
+          41.48
+        ],
+        "cedida": [
+          38.46,
+          32.82,
+          44.1
+        ],
+        "otra": [
+          0.06,
+          0.0,
+          0.17
+        ]
+      },
+      "eventos": {
+        "propia": 146,
+        "pagada": 136,
+        "invasion": 10,
+        "plazos": 0,
+        "alquilada": 155,
+        "cedida": 215,
+        "otra": 1
+      }
+    },
+    "25–29": {
+      "n": 1160,
+      "estimate": {
+        "propia": [
+          34.01,
+          30.26,
+          37.76
+        ],
+        "pagada": [
+          31.42,
+          27.8,
+          35.04
+        ],
+        "invasion": [
+          2.3,
+          null,
+          null
+        ],
+        "plazos": [
+          0.29,
+          null,
+          null
+        ],
+        "alquilada": [
+          32.21,
+          28.11,
+          36.31
+        ],
+        "cedida": [
+          33.28,
+          29.66,
+          36.9
+        ],
+        "otra": [
+          0.51,
+          0.0,
+          1.17
+        ]
+      },
+      "eventos": {
+        "propia": 458,
+        "pagada": 428,
+        "invasion": 27,
+        "plazos": 3,
+        "alquilada": 303,
+        "cedida": 396,
+        "otra": 3
+      }
+    },
+    "30–34": {
+      "n": 2106,
+      "estimate": {
+        "propia": [
+          50.55,
+          47.46,
+          53.63
+        ],
+        "pagada": [
+          44.95,
+          41.94,
+          47.96
+        ],
+        "invasion": [
+          5.04,
+          3.54,
+          6.53
+        ],
+        "plazos": [
+          0.56,
+          null,
+          null
+        ],
+        "alquilada": [
+          23.38,
+          20.47,
+          26.28
+        ],
+        "cedida": [
+          25.71,
+          23.19,
+          28.23
+        ],
+        "otra": [
+          0.37,
+          0.0,
+          0.73
+        ]
+      },
+      "eventos": {
+        "propia": 1118,
+        "pagada": 1002,
+        "invasion": 108,
+        "plazos": 8,
+        "alquilada": 417,
+        "cedida": 566,
+        "otra": 5
+      }
+    },
+    "35–44": {
+      "n": 6385,
+      "estimate": {
+        "propia": [
+          64.32,
+          62.41,
+          66.23
+        ],
+        "pagada": [
+          57.47,
+          55.56,
+          59.38
+        ],
+        "invasion": [
+          5.86,
+          4.91,
+          6.81
+        ],
+        "plazos": [
+          0.99,
+          0.58,
+          1.41
+        ],
+        "alquilada": [
+          15.56,
+          14.08,
+          17.05
+        ],
+        "cedida": [
+          19.87,
+          18.33,
+          21.4
+        ],
+        "otra": [
+          0.25,
+          0.1,
+          0.39
+        ]
+      },
+      "eventos": {
+        "propia": 4233,
+        "pagada": 3825,
+        "invasion": 362,
+        "plazos": 46,
+        "alquilada": 889,
+        "cedida": 1246,
+        "otra": 17
+      }
+    },
+    "45–64": {
+      "n": 14298,
+      "estimate": {
+        "propia": [
+          78.55,
+          77.39,
+          79.71
+        ],
+        "pagada": [
+          72.45,
+          71.18,
+          73.72
+        ],
+        "invasion": [
+          5.44,
+          4.65,
+          6.23
+        ],
+        "plazos": [
+          0.66,
+          0.44,
+          0.89
+        ],
+        "alquilada": [
+          8.01,
+          7.26,
+          8.76
+        ],
+        "cedida": [
+          13.26,
+          12.29,
+          14.22
+        ],
+        "otra": [
+          0.18,
+          0.05,
+          0.31
+        ]
+      },
+      "eventos": {
+        "propia": 11499,
+        "pagada": 10720,
+        "invasion": 709,
+        "plazos": 70,
+        "alquilada": 982,
+        "cedida": 1798,
+        "otra": 19
+      }
+    },
+    "65 y más": {
+      "n": 9230,
+      "estimate": {
+        "propia": [
+          86.31,
+          85.19,
+          87.42
+        ],
+        "pagada": [
+          82.22,
+          80.94,
+          83.49
+        ],
+        "invasion": [
+          3.88,
+          3.08,
+          4.68
+        ],
+        "plazos": [
+          0.21,
+          null,
+          null
+        ],
+        "alquilada": [
+          3.49,
+          2.85,
+          4.14
+        ],
+        "cedida": [
+          10.05,
+          9.15,
+          10.96
+        ],
+        "otra": [
+          0.14,
+          0.02,
+          0.26
+        ]
+      },
+      "eventos": {
+        "propia": 8036,
+        "pagada": 7729,
+        "invasion": 290,
+        "plazos": 17,
+        "alquilada": 241,
+        "cedida": 943,
+        "otra": 10
+      }
+    },
+    "25–34 / Con superior completa": {
+      "n": 805,
+      "estimate": {
+        "propia": [
+          39.34,
+          34.5,
+          44.19
+        ],
+        "pagada": [
+          35.66,
+          30.93,
+          40.4
+        ],
+        "invasion": [
+          2.74,
+          null,
+          null
+        ],
+        "plazos": [
+          0.94,
+          null,
+          null
+        ],
+        "alquilada": [
+          28.19,
+          23.34,
+          33.05
+        ],
+        "cedida": [
+          31.88,
+          27.36,
+          36.4
+        ],
+        "otra": [
+          0.58,
+          0.0,
+          1.27
+        ]
+      },
+      "eventos": {
+        "propia": 309,
+        "pagada": 274,
+        "invasion": 29,
+        "plazos": 6,
+        "alquilada": 219,
+        "cedida": 274,
+        "otra": 3
+      }
+    },
+    "25–34 / Sin superior completa": {
+      "n": 2459,
+      "estimate": {
+        "propia": [
+          46.28,
+          43.54,
+          49.03
+        ],
+        "pagada": [
+          41.52,
+          38.87,
+          44.17
+        ],
+        "invasion": [
+          4.47,
+          3.13,
+          5.81
+        ],
+        "plazos": [
+          0.29,
+          null,
+          null
+        ],
+        "alquilada": [
+          26.06,
+          23.29,
+          28.82
+        ],
+        "cedida": [
+          27.3,
+          24.9,
+          29.69
+        ],
+        "otra": [
+          0.36,
+          0.0,
+          0.75
+        ]
+      },
+      "eventos": {
+        "propia": 1267,
+        "pagada": 1156,
+        "invasion": 106,
+        "plazos": 5,
+        "alquilada": 500,
+        "cedida": 687,
+        "otra": 5
+      }
+    },
+    "25–34 / Técnica o no universitaria completa": {
+      "n": 394,
+      "estimate": {
+        "propia": [
+          36.95,
+          30.28,
+          43.62
+        ],
+        "pagada": [
+          33.5,
+          27.01,
+          39.99
+        ],
+        "invasion": [
+          3.45,
+          null,
+          null
+        ],
+        "plazos": [
+          0.0,
+          null,
+          null
+        ],
+        "alquilada": [
+          27.62,
+          20.68,
+          34.55
+        ],
+        "cedida": [
+          35.43,
+          28.84,
+          42.02
+        ],
+        "otra": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "eventos": {
+        "propia": 151,
+        "pagada": 134,
+        "invasion": 17,
+        "plazos": 0,
+        "alquilada": 99,
+        "cedida": 144,
+        "otra": 0
+      }
+    },
+    "25–34 / Universitaria completa o posgrado": {
+      "n": 411,
+      "estimate": {
+        "propia": [
+          41.59,
+          34.63,
+          48.54
+        ],
+        "pagada": [
+          37.69,
+          30.83,
+          44.55
+        ],
+        "invasion": [
+          2.07,
+          null,
+          null
+        ],
+        "plazos": [
+          1.82,
+          null,
+          null
+        ],
+        "alquilada": [
+          28.73,
+          21.91,
+          35.55
+        ],
+        "cedida": [
+          28.56,
+          22.31,
+          34.8
+        ],
+        "otra": [
+          1.13,
+          0.0,
+          2.46
+        ]
+      },
+      "eventos": {
+        "propia": 158,
+        "pagada": 140,
+        "invasion": 12,
+        "plazos": 6,
+        "alquilada": 120,
+        "cedida": 130,
+        "otra": 3
+      }
+    },
+    "25–34 / Lima Metropolitana": {
+      "n": 359,
+      "estimate": {
+        "propia": [
+          34.72,
+          28.81,
+          40.63
+        ],
+        "pagada": [
+          30.45,
+          24.84,
+          36.07
+        ],
+        "invasion": [
+          3.55,
+          null,
+          null
+        ],
+        "plazos": [
+          0.72,
+          null,
+          null
+        ],
+        "alquilada": [
+          44.89,
+          38.28,
+          51.5
+        ],
+        "cedida": [
+          19.35,
+          14.81,
+          23.89
+        ],
+        "otra": [
+          1.04,
+          0.0,
+          2.08
+        ]
+      },
+      "eventos": {
+        "propia": 129,
+        "pagada": 110,
+        "invasion": 14,
+        "plazos": 5,
+        "alquilada": 149,
+        "cedida": 77,
+        "otra": 4
+      }
+    },
+    "25–34 / Otro urbano": {
+      "n": 1855,
+      "estimate": {
+        "propia": [
+          42.19,
+          39.19,
+          45.18
+        ],
+        "pagada": [
+          36.25,
+          33.38,
+          39.11
+        ],
+        "invasion": [
+          5.47,
+          4.16,
+          6.79
+        ],
+        "plazos": [
+          0.47,
+          null,
+          null
+        ],
+        "alquilada": [
+          23.3,
+          20.85,
+          25.76
+        ],
+        "cedida": [
+          34.33,
+          31.54,
+          37.11
+        ],
+        "otra": [
+          0.18,
+          0.0,
+          0.43
+        ]
+      },
+      "eventos": {
+        "propia": 747,
+        "pagada": 630,
+        "invasion": 111,
+        "plazos": 6,
+        "alquilada": 486,
+        "cedida": 619,
+        "otra": 3
+      }
+    },
+    "25–34 / Rural": {
+      "n": 1052,
+      "estimate": {
+        "propia": [
+          66.81,
+          63.5,
+          70.11
+        ],
+        "pagada": [
+          66.24,
+          62.89,
+          69.58
+        ],
+        "invasion": [
+          0.57,
+          null,
+          null
+        ],
+        "plazos": [
+          0.0,
+          null,
+          null
+        ],
+        "alquilada": [
+          6.4,
+          4.8,
+          8.0
+        ],
+        "cedida": [
+          26.71,
+          23.62,
+          29.8
+        ],
+        "otra": [
+          0.09,
+          0.0,
+          0.25
+        ]
+      },
+      "eventos": {
+        "propia": 700,
+        "pagada": 690,
+        "invasion": 10,
+        "plazos": 0,
+        "alquilada": 85,
+        "cedida": 266,
+        "otra": 1
+      }
+    },
+    "25–34 / Mujeres": {
+      "n": 1283,
+      "estimate": {
+        "propia": [
+          40.66,
+          36.98,
+          44.34
+        ],
+        "pagada": [
+          35.96,
+          32.42,
+          39.51
+        ],
+        "invasion": [
+          4.57,
+          3.17,
+          5.98
+        ],
+        "plazos": [
+          0.12,
+          null,
+          null
+        ],
+        "alquilada": [
+          30.44,
+          26.55,
+          34.33
+        ],
+        "cedida": [
+          28.56,
+          25.18,
+          31.93
+        ],
+        "otra": [
+          0.34,
+          0.0,
+          0.9
+        ]
+      },
+      "eventos": {
+        "propia": 567,
+        "pagada": 499,
+        "invasion": 67,
+        "plazos": 1,
+        "alquilada": 334,
+        "cedida": 380,
+        "otra": 2
+      }
+    },
+    "25–34 / Varones": {
+      "n": 1983,
+      "estimate": {
+        "propia": [
+          46.87,
+          43.62,
+          50.12
+        ],
+        "pagada": [
+          42.53,
+          39.36,
+          45.7
+        ],
+        "invasion": [
+          3.66,
+          2.17,
+          5.14
+        ],
+        "plazos": [
+          0.68,
+          null,
+          null
+        ],
+        "alquilada": [
+          24.17,
+          20.97,
+          27.37
+        ],
+        "cedida": [
+          28.5,
+          25.73,
+          31.26
+        ],
+        "otra": [
+          0.47,
+          0.04,
+          0.89
+        ]
+      },
+      "eventos": {
+        "propia": 1009,
+        "pagada": 931,
+        "invasion": 68,
+        "plazos": 10,
+        "alquilada": 386,
+        "cedida": 582,
+        "otra": 6
+      }
+    },
+    "25–34 / Total": {
+      "n": 3266,
+      "estimate": {
+        "propia": [
+          44.4,
+          41.93,
+          46.88
+        ],
+        "pagada": [
+          39.93,
+          37.54,
+          42.31
+        ],
+        "invasion": [
+          4.02,
+          2.94,
+          5.1
+        ],
+        "plazos": [
+          0.46,
+          null,
+          null
+        ],
+        "alquilada": [
+          26.66,
+          24.15,
+          29.17
+        ],
+        "cedida": [
+          28.52,
+          26.4,
+          30.64
+        ],
+        "otra": [
+          0.42,
+          0.08,
+          0.76
+        ]
+      },
+      "eventos": {
+        "propia": 1576,
+        "pagada": 1430,
+        "invasion": 135,
+        "plazos": 11,
+        "alquilada": 720,
+        "cedida": 962,
+        "otra": 8
+      }
+    }
+  },
+  "personas": {
+    "18–24": {
+      "n": 10006,
+      "estimate": {
+        "hijo_nieto": [
+          83.62,
+          82.51,
+          84.74
+        ],
+        "jefe_pareja": [
+          8.14,
+          7.31,
+          8.97
+        ],
+        "propia": [
+          72.09,
+          70.46,
+          73.73
+        ]
+      },
+      "eventos": {
+        "hijo_nieto": 8288,
+        "jefe_pareja": 952,
+        "propia": 7472
+      }
+    },
+    "25–29": {
+      "n": 6067,
+      "estimate": {
+        "hijo_nieto": [
+          59.55,
+          57.58,
+          61.51
+        ],
+        "jefe_pareja": [
+          30.33,
+          28.5,
+          32.16
+        ],
+        "propia": [
+          68.7,
+          66.66,
+          70.73
+        ]
+      },
+      "eventos": {
+        "hijo_nieto": 3342,
+        "jefe_pareja": 2179,
+        "propia": 4203
+      }
+    },
+    "30–34": {
+      "n": 6268,
+      "estimate": {
+        "hijo_nieto": [
+          36.93,
+          34.95,
+          38.9
+        ],
+        "jefe_pareja": [
+          54.41,
+          52.28,
+          56.54
+        ],
+        "propia": [
+          67.74,
+          65.81,
+          69.67
+        ]
+      },
+      "eventos": {
+        "hijo_nieto": 2020,
+        "jefe_pareja": 3798,
+        "propia": 4290
+      }
+    },
+    "25–34 / Con superior completa": {
+      "n": 3961,
+      "estimate": {
+        "hijo_nieto": [
+          63.42,
+          61.08,
+          65.77
+        ],
+        "jefe_pareja": [
+          28.44,
+          26.23,
+          30.64
+        ],
+        "propia": [
+          71.61,
+          69.34,
+          73.88
+        ]
+      },
+      "eventos": {
+        "hijo_nieto": 2355,
+        "jefe_pareja": 1294,
+        "propia": 2751
+      }
+    },
+    "25–34 / Sin superior completa": {
+      "n": 8363,
+      "estimate": {
+        "hijo_nieto": [
+          41.01,
+          39.25,
+          42.77
+        ],
+        "jefe_pareja": [
+          48.95,
+          47.04,
+          50.87
+        ],
+        "propia": [
+          66.64,
+          64.8,
+          68.47
+        ]
+      },
+      "eventos": {
+        "hijo_nieto": 3003,
+        "jefe_pareja": 4679,
+        "propia": 5737
+      }
+    },
+    "25–34 / Técnica o no universitaria completa": {
+      "n": 1537,
+      "estimate": {
+        "hijo_nieto": [
+          55.58,
+          51.98,
+          59.17
+        ],
+        "jefe_pareja": [
+          35.32,
+          31.91,
+          38.72
+        ],
+        "propia": [
+          68.29,
+          64.8,
+          71.78
+        ]
+      },
+      "eventos": {
+        "hijo_nieto": 757,
+        "jefe_pareja": 652,
+        "propia": 1004
+      }
+    },
+    "25–34 / Universitaria completa o posgrado": {
+      "n": 2424,
+      "estimate": {
+        "hijo_nieto": [
+          68.58,
+          65.6,
+          71.56
+        ],
+        "jefe_pareja": [
+          23.92,
+          21.12,
+          26.72
+        ],
+        "propia": [
+          73.79,
+          70.95,
+          76.63
+        ]
+      },
+      "eventos": {
+        "hijo_nieto": 1598,
+        "jefe_pareja": 642,
+        "propia": 1747
+      }
+    }
+  },
+  "standardized": {
+    "n": 3264,
+    "pesos_celdas": [
+      {
+        "edad": "25–29",
+        "ambito": "Lima Metropolitana",
+        "peso": 0.12320391
+      },
+      {
+        "edad": "25–29",
+        "ambito": "Resto urbano",
+        "peso": 0.19290298
+      },
+      {
+        "edad": "25–29",
+        "ambito": "Rural",
+        "peso": 0.05610912
+      },
+      {
+        "edad": "30–34",
+        "ambito": "Lima Metropolitana",
+        "peso": 0.17131865
+      },
+      {
+        "edad": "30–34",
+        "ambito": "Resto urbano",
+        "peso": 0.33223963
+      },
+      {
+        "edad": "30–34",
+        "ambito": "Rural",
+        "peso": 0.12422575
+      }
+    ],
+    "superior": [
+      40.8431,
+      36.2883,
+      45.3978
+    ],
+    "sin_superior": [
+      45.088,
+      42.2102,
+      47.9658
+    ],
+    "diferencia_pp": [
+      -4.2449,
+      -9.4138,
+      0.9239
+    ],
+    "sensibilidad_upm_unica_varianza_cero_pp": [
+      -4.2449,
+      -9.413,
+      0.9231
+    ]
+  }
+}

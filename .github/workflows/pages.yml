@@ -1,0 +1,44 @@
+name: Publicar visor tras el GO
+on:
+  workflow_dispatch:
+    inputs:
+      go_confirmado:
+        description: Confirmo el GO del titular para publicar el visor
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: ${{ inputs.go_confirmado }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Comprobar integridad y preparar visor
+        env:
+          VIS_PUBLICACION: "1"
+        run: node tools/reproducir.mjs --check --pages
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar visor
+        id: deployment
+        uses: actions/deploy-pages@v4

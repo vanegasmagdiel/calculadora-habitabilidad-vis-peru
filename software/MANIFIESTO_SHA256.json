@@ -1,0 +1,82 @@
+{
+  "motor": "3.0.4",
+  "corte_consulta": "2026-12-06",
+  "pruebas_verificadas": 54,
+  "auditoria_v3_0_3_sha256": "9b6084d924d5a88d4663b553953292071906548a47883a5dca62a059fe76dfde",
+  "reauditoria": {
+    "integrada": {
+      "comprobaciones": 49,
+      "conformes": 46,
+      "observaciones": 3,
+      "fisuras": 0
+    },
+    "ligera": {
+      "comprobaciones": 49,
+      "conformes": 46,
+      "observaciones": 3,
+      "fisuras": 0
+    }
+  },
+  "archivos": {
+    "Calculadora_VIS_Peru_v3_0_4.html": {
+      "bytes": 9171146,
+      "sha256": "3a9b1ded97221aabb078b7213e7cc684f682501545c61653b9503e05d3d4178d"
+    },
+    "Calculadora_VIS_Peru_v3_0_4_Ligera.html": {
+      "bytes": 299122,
+      "sha256": "2f79bfde079f1f641a11c9d9bf646ae1098e40424b93493f5be698e8bd6cee97"
+    },
+    "Instructivo_Calculadora_VIS_Peru_v3_0_4.pdf": {
+      "bytes": 81066,
+      "sha256": "32e816c879b36f17d06dee31a4660217bf4bc739c16f2cf44c7d4fe66d09668b"
+    },
+    "LEEME.md": {
+      "bytes": 2685,
+      "sha256": "91d7faac1630adab642639f4f4c534173412a38f5e38887bb19da8a8535c377c"
+    },
+    "PLAN_DE_SOLUCIONES_VIS_v3_0_4.md": {
+      "bytes": 3920,
+      "sha256": "64711adeb70abca1d88eea660ed892cf403ca09ca9dc643aafdf3a8c60501eba"
+    },
+    "Presentacion_VIS_Peru_27_paginas.pdf": {
+      "bytes": 6653986,
+      "sha256": "9db188fee4395e3872f220a6f226ac3a5480e8fdff9bb22676a71035791e8748"
+    },
+    "fichas/Ejemplos_AB_v3_0_4.json": {
+      "bytes": 8365,
+      "sha256": "66236e3bfb3d5d1be3ddd3c2ec7fd0320c321068b3361ff5b4677fab4c285c99"
+    },
+    "verificacion/T11_Ejemplo_A.csv": {
+      "bytes": 18146,
+      "sha256": "c56281544c1bebd721e6479d1663020de4fea81bcb1ce197526a84e8f5ec5a99"
+    },
+    "verificacion/T13_Diagnostico_impreso.pdf": {
+      "bytes": 58698,
+      "sha256": "17b741a6a259203d225a43909782beb31164ff5dbe6cee6e1814114d9f56e220"
+    },
+    "verificacion/T52_A_condiciones_pendientes.csv": {
+      "bytes": 15377,
+      "sha256": "f808c12266a3c063c3dbd600fdb2242cd47d14e554da58b36b04050c2c6b6e33"
+    },
+    "verificacion/T52_A_condiciones_pendientes.pdf": {
+      "bytes": 50880,
+      "sha256": "a191e1d740603c2ddc2b3de64afabfb35771282093bde519b21e46afc92a3cfb"
+    },
+    "verificacion/reauditoria_integrada.json": {
+      "bytes": 13220,
+      "sha256": "648ed004daf60d9618e23c35fc8b028b984f33ece400c688ea2fce682d6c7915"
+    },
+    "verificacion/reauditoria_ligera.json": {
+      "bytes": 13220,
+      "sha256": "6f939df1dcde18bd53d5cda67e36dee5443bb0de31d41563d648ba70351c356d"
+    },
+    "verificacion/resultados.json": {
+      "bytes": 16895,
+      "sha256": "7b2e3b7cfc980a6beffea2d6f905c910c849b101a0ee28c8abcba9fdd5612768"
+    },
+    "verificacion/verificar.py": {
+      "bytes": 52741,
+      "sha256": "10f8ba12ef99bed88e4c7ed84e33b13064079879fbc052ed1d8f62a2c56b7bcc"
+    }
+  }
+}

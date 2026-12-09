@@ -1,0 +1,32 @@
+{
+  "encuesta": 1031,
+  "anio": 2025,
+  "fecha_descarga_original": null,
+  "fecha_revalidacion_lote": "2026-12-09",
+  "modulos": {
+    "01": {
+      "modulo": 100,
+      "archivo": "1031-Modulo01.zip",
+      "miembro": "1031-Modulo01/enaho01-2025-100.dta",
+      "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/STATA/1031-Modulo01.zip",
+      "sha256_zip": "6b6c6d23c3f68a8becd397ab850a31040a12fc6dc75fbceafcaac96cd4238204",
+      "sha256_stata": "5d5c578c2d11f29b1902a2cb0c03d925f0a9eed07fcd1f2aa83f593763e08f76"
+    },
+    "02": {
+      "modulo": 200,
+      "archivo": "1031-Modulo02.zip",
+      "miembro": "1031-Modulo02/enaho01-2025-200.dta",
+      "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/STATA/1031-Modulo02.zip",
+      "sha256_zip": "97352fdaaefca4c58c13b880bce65edc10d568ed5f5eab3c85b382023b9e450f",
+      "sha256_stata": "a2a5858caa9e3ef60c169a84f460a354289ea0b915751bc341be6d375e3ccc74"
+    },
+    "03": {
+      "modulo": 300,
+      "archivo": "1031-Modulo03.zip",
+      "miembro": "1031-Modulo03/enaho01a-2025-300.dta",
+      "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/STATA/1031-Modulo03.zip",
+      "sha256_zip": "b11619438036cbbf8a534af03dba92a1025a30ebc356294528b43c5f9c30d6de",
+      "sha256_stata": "d55fccdc5cdbc0e7db3e9dacc1371858db1c3bd9eb9ccc069cc8dbf1280ec249"
+    }
+  }
+}

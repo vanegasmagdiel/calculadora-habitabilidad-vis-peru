@@ -1,0 +1,662 @@
+{
+  "Chrome": "151.0.7922.34",
+  "Casos": 54,
+  "OK": 54,
+  "Resultados": [
+    {
+      "id": "T00",
+      "fisuras": [
+        "F17"
+      ],
+      "title": "Carga autónoma y visor diferido",
+      "verdict": "OK",
+      "observed": {
+        "edición_integrada_bytes": 9171146,
+        "visor_bajo_demanda": true
+      }
+    },
+    {
+      "id": "T01",
+      "fisuras": [],
+      "title": "Ejemplo A conserva perfil y sensibilidad publicados",
+      "verdict": "OK",
+      "observed": {
+        "índice": 67.0,
+        "dimensiones": [
+          74.3,
+          69.4,
+          72.2,
+          57.3,
+          83.3,
+          33.3
+        ]
+      }
+    },
+    {
+      "id": "T02",
+      "fisuras": [
+        "F05"
+      ],
+      "title": "Ejemplo B y comparación válida A → B",
+      "verdict": "OK",
+      "observed": {
+        "índice": 97.0,
+        "variación": 30.0,
+        "parque": 3.6
+      }
+    },
+    {
+      "id": "T03",
+      "fisuras": [],
+      "title": "Formato de miles y coma decimal",
+      "verdict": "OK",
+      "observed": "2 700,0 m²"
+    },
+    {
+      "id": "T04",
+      "fisuras": [
+        "F01"
+      ],
+      "title": "Omisiones producen intervalo y clasificación abierta",
+      "verdict": "OK",
+      "observed": {
+        "intervalo": [
+          57.9,
+          76.2
+        ],
+        "cobertura": 81.7
+      }
+    },
+    {
+      "id": "T05",
+      "fisuras": [
+        "F03",
+        "F06"
+      ],
+      "title": "Anteproyecto proyectado y Entrega diferenciada",
+      "verdict": "OK",
+      "observed": "67,0 proyectado; en Entrega la evidencia de diseño queda pendiente."
+    },
+    {
+      "id": "T06",
+      "fisuras": [
+        "F02"
+      ],
+      "title": "Metas locales con justificación individual y piloto visible",
+      "verdict": "OK",
+      "observed": {
+        "piloto": 67.0,
+        "local": 79.6,
+        "justificaciones": 8
+      }
+    },
+    {
+      "id": "T07",
+      "fisuras": [
+        "F07"
+      ],
+      "title": "El IFM de VIS priorizada prevalece sobre un tope general",
+      "verdict": "OK",
+      "observed": {
+        "IFM": 2700,
+        "límite": 2071,
+        "estado": "Por resolver"
+      }
+    },
+    {
+      "id": "T08",
+      "fisuras": [
+        "F07"
+      ],
+      "title": "Tope adicional sin fuente produce aviso",
+      "verdict": "OK",
+      "observed": "Tope adicional ignorado con aviso. Conserva S/ 3 715 también en el modo didáctico."
+    },
+    {
+      "id": "T09",
+      "fisuras": [
+        "F01",
+        "F14"
+      ],
+      "title": "Cero acreditado y demanda desconocida tienen tratamientos distintos",
+      "verdict": "OK",
+      "observed": "Cero acreditado excluye la métrica. Demanda vacía produce intervalo."
+    },
+    {
+      "id": "T10",
+      "fisuras": [
+        "F12"
+      ],
+      "title": "Límite explícito de nota y guardado en el límite",
+      "verdict": "OK",
+      "observed": "Límite visible. Se guardan 5 000 caracteres y se rechazan 5 200."
+    },
+    {
+      "id": "T11",
+      "fisuras": [
+        "F10"
+      ],
+      "title": "CSV UTF-8, esquema estable, coma decimal y dos decimales",
+      "verdict": "OK",
+      "observed": {
+        "columnas": 12,
+        "índice": "67,02",
+        "estado_en_columna_propia": true
+      }
+    },
+    {
+      "id": "T12",
+      "fisuras": [
+        "F01",
+        "F10"
+      ],
+      "title": "Entrada inválida suspende índice y CSV",
+      "verdict": "OK",
+      "observed": "Exportación deshabilitada. Índice suspendido."
+    },
+    {
+      "id": "T13",
+      "fisuras": [
+        "F09"
+      ],
+      "title": "PDF con proyecto, ámbito, fase, fecha, versión y opción de entradas",
+      "verdict": "OK",
+      "observed": {
+        "cabecera_antes_de_publicar": [
+          "Ejemplo A - prueba de impresión",
+          "Sector del ejemplo A",
+          "Ejercicio hipotético",
+          "Fecha de emisión",
+          "3.0.4",
+          "Corte de referencias",
+          "Entradas registradas"
+        ],
+        "entradas_opcionales": true
+      }
+    },
+    {
+      "id": "T14",
+      "fisuras": [
+        "F05"
+      ],
+      "title": "Suspende cada comparación con contexto cambiado",
+      "verdict": "OK",
+      "observed": {
+        "cambios_probados": [
+          "people",
+          "profile",
+          "net",
+          "ifm",
+          "users",
+          "demand",
+          "period",
+          "route",
+          "facility",
+          "stage",
+          "accessNeed"
+        ]
+      }
+    },
+    {
+      "id": "T15",
+      "fisuras": [
+        "F03"
+      ],
+      "title": "Un caso didáctico no se certifica como Entrega",
+      "verdict": "OK",
+      "observed": "La procedencia didáctica sigue visible y suspende el resultado."
+    },
+    {
+      "id": "T16",
+      "fisuras": [
+        "F03"
+      ],
+      "title": "Localizador con documento, fecha válida y referencia",
+      "verdict": "OK",
+      "observed": "Probados localizador trivial, fecha imposible y localizador estructurado."
+    },
+    {
+      "id": "T17",
+      "fisuras": [
+        "F08"
+      ],
+      "title": "Ficha AVN especial verifica requisitos, ahorro y BFH",
+      "verdict": "OK",
+      "observed": "AVN accesible verifica ahorro y BFH. Anexo 6: dos dormitorios en unifamiliar y tres en multifamiliar de 50 m²."
+    },
+    {
+      "id": "T18",
+      "fisuras": [
+        "F05",
+        "F12"
+      ],
+      "title": "Ida y vuelta JSON conserva índice, base, variaciones y metadatos",
+      "verdict": "OK",
+      "observed": {
+        "motor": "3.0.4",
+        "delta": 30.0,
+        "huella": "954476e03f3e166b15e20291e23b60fa9394b3ab21c1ca4bcbc2addbb96ffae4"
+      }
+    },
+    {
+      "id": "T19",
+      "fisuras": [
+        "F12"
+      ],
+      "title": "A en formato v2 sin clave base",
+      "verdict": "OK",
+      "observed": "A v2 carga sin base y conserva 67,0 y procedencia didáctica."
+    },
+    {
+      "id": "T20",
+      "fisuras": [
+        "F10"
+      ],
+      "title": "Serialización segura de texto en HTML y CSV",
+      "verdict": "OK",
+      "observed": "Etiqueta tratada como texto y expresión simple preservada como texto de hoja de cálculo."
+    },
+    {
+      "id": "T21",
+      "fisuras": [
+        "F15",
+        "G03"
+      ],
+      "title": "Limpiar elimina procedencia, modalidad y base",
+      "verdict": "OK",
+      "observed": "Limpiar reinicia la procedencia; se admite completar una ficha tras usar un ejemplo."
+    },
+    {
+      "id": "T22",
+      "fisuras": [
+        "F04",
+        "G04"
+      ],
+      "title": "Pisos fijos por persona, dormitorio y agua limitan la banda",
+      "verdict": "OK",
+      "observed": {
+        "puntaje_bruto": 92.3,
+        "clasificación": "Brechas relevantes",
+        "protege_frente_a_metas_locales": true
+      }
+    },
+    {
+      "id": "T23",
+      "fisuras": [
+        "F11"
+      ],
+      "title": "Registro de reglas y calendario de revisión efectivo",
+      "verdict": "OK",
+      "observed": {
+        "parámetros": 50,
+        "aviso_2027": true
+      }
+    },
+    {
+      "id": "T24",
+      "fisuras": [
+        "F01"
+      ],
+      "title": "Valor fuera de rango suspende puntaje e intervalo",
+      "verdict": "OK",
+      "observed": "150 % suspende. Corregir a 70 % restaura 67,0."
+    },
+    {
+      "id": "T25",
+      "fisuras": [
+        "F08"
+      ],
+      "title": "Fronteras AVN de área, precio y quinta progresiva",
+      "verdict": "OK",
+      "observed": {
+        "24.99": [
+          "fail",
+          "pass",
+          "pending"
+        ],
+        "25": [
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "34.99": [
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "35": [
+          "pass",
+          "fail",
+          "pending"
+        ]
+      }
+    },
+    {
+      "id": "T26",
+      "fisuras": [
+        "F08",
+        "F11"
+      ],
+      "title": "Regresión CSP y cálculo de la TH.010 Tipo 3",
+      "verdict": "OK",
+      "observed": {
+        "CSP": [
+          35475,
+          110000,
+          2475
+        ],
+        "TH.010_tipo3": 1300
+      }
+    },
+    {
+      "id": "T27",
+      "fisuras": [
+        "F03",
+        "F06"
+      ],
+      "title": "Procedencia de evidencia y necesidad de accesibilidad",
+      "verdict": "OK",
+      "observed": "Diseño insuficiente para Entrega. Exención de ruta solo con evidencia."
+    },
+    {
+      "id": "T28",
+      "fisuras": [
+        "F16"
+      ],
+      "title": "Sensibilidad de método y faltantes con semilla reproducible",
+      "verdict": "OK",
+      "observed": {
+        "seed": 26412026,
+        "runs": 1000,
+        "arith": {
+          "min": 64.59043221043437,
+          "p05": 66.19117169042066,
+          "p50": 69.25129400048722,
+          "p95": 74.6169001400606,
+          "max": 75.44485149786716
+        },
+        "geo": {
+          "min": 62.65207957920221,
+          "p05": 64.34550139014819,
+          "p50": 67.4939930603144,
+          "p95": 72.91292725078227,
+          "max": 73.7592184956218
+        }
+      }
+    },
+    {
+      "id": "T29",
+      "fisuras": [
+        "F01",
+        "G01"
+      ],
+      "title": "La importación retira exclusiones arbitrarias",
+      "verdict": "OK",
+      "observed": {
+        "tres_exclusiones_heredadas": "intervalo 57,9–76,2",
+        "doce_exclusiones_heredadas": "sin índice ni intervalo"
+      }
+    },
+    {
+      "id": "T30",
+      "fisuras": [
+        "F12"
+      ],
+      "title": "Comprueba la huella y la atomicidad de importación",
+      "verdict": "OK",
+      "observed": "Ficha alterada rechazada. Se conservó el estado anterior."
+    },
+    {
+      "id": "T31",
+      "fisuras": [
+        "F11",
+        "F13",
+        "F18"
+      ],
+      "title": "Fuentes públicas y rótulos alineados en HTML y PDF",
+      "verdict": "OK",
+      "observed": {
+        "E08": "https://unhabitat.org/knowledge/publications/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",
+        "transcripción_y_PDF_revisados": true
+      }
+    },
+    {
+      "id": "T32",
+      "fisuras": [
+        "F17"
+      ],
+      "title": "Visor integrado, navegación, texto y descarga verificable",
+      "verdict": "OK",
+      "observed": {
+        "bytes_HTML": 9171146,
+        "páginas": 27,
+        "pdf_SHA256": "9db188fee4395e3872f220a6f226ac3a5480e8fdff9bb22676a71035791e8748"
+      }
+    },
+    {
+      "id": "T33",
+      "fisuras": [
+        "F17"
+      ],
+      "title": "Edición ligera en móvil y PDF local junto al HTML",
+      "verdict": "OK",
+      "observed": {
+        "bytes_HTML": 299122,
+        "páginas": 27,
+        "pdf_SHA256": "9db188fee4395e3872f220a6f226ac3a5480e8fdff9bb22676a71035791e8748"
+      }
+    },
+    {
+      "id": "T34",
+      "fisuras": [
+        "F06",
+        "F12",
+        "G03",
+        "G07",
+        "H02"
+      ],
+      "title": "Guardado, importación y declaración propia",
+      "verdict": "OK",
+      "observed": "Origen vacío y antecedente disponible. Una nueva revisión habilita el resultado."
+    },
+    {
+      "id": "T35",
+      "fisuras": [
+        "F07",
+        "F08",
+        "F11"
+      ],
+      "title": "Régimen histórico sin validación automática",
+      "verdict": "OK",
+      "observed": "Los valores de 2026 quedan como referencias para cotejo histórico."
+    },
+    {
+      "id": "T36",
+      "fisuras": [
+        "F08"
+      ],
+      "title": "Adicional AVN mayor y dormitorios CSP no convencional",
+      "verdict": "OK",
+      "observed": "El adicional mayor se aplica una vez. La causal por expediente permanece pendiente, y CSP no convencional exige dos dormitorios según el art. 3.3."
+    },
+    {
+      "id": "T37",
+      "fisuras": [
+        "G02"
+      ],
+      "title": "Vigencia por regla y transición 2026–2027",
+      "verdict": "OK",
+      "observed": "Noviembre cotejado. Tope AVN habilitado desde el 24 de junio. Referencias históricas y actuales diferenciadas."
+    },
+    {
+      "id": "T38",
+      "fisuras": [
+        "G05"
+      ],
+      "title": "Un faltante crítico suspende también el intervalo",
+      "verdict": "OK",
+      "observed": "Las tres métricas críticas se probaron individualmente en B."
+    },
+    {
+      "id": "T39",
+      "fisuras": [
+        "G06",
+        "H02"
+      ],
+      "title": "Cambios de condiciones, métricas y documentos vuelven a pedir cotejo",
+      "verdict": "OK",
+      "observed": {
+        "ediciones_revocan_confirmación": [
+          "gate_risk",
+          "usable",
+          "ev_area",
+          "legal_license"
+        ],
+        "validación_fecha": true
+      }
+    },
+    {
+      "id": "T40",
+      "fisuras": [
+        "G08"
+      ],
+      "title": "Solo A y B y presentación actualizada",
+      "verdict": "OK",
+      "observed": "Dos ejemplos en ambas ediciones y una ficha comparativa A→B. Portada y método del PDF alineados."
+    },
+    {
+      "id": "T41",
+      "fisuras": [
+        "H01"
+      ],
+      "title": "Folios numéricos y alfanuméricos con retroalimentación por campo",
+      "verdict": "OK",
+      "observed": "Folios 7, 11, 22 y EXP-17 válidos. Mensajes separados para título, fecha y folio."
+    },
+    {
+      "id": "T42",
+      "fisuras": [
+        "H03"
+      ],
+      "title": "Recuperación de procedencia antigua sin habilitar ejemplos reetiquetados",
+      "verdict": "OK",
+      "observed": "Migración explícita de v3.0.0 y v3.0.1. Se conserva el bloqueo si hay señales didácticas."
+    },
+    {
+      "id": "T43",
+      "fisuras": [
+        "H02"
+      ],
+      "title": "La base real importada también requiere confirmación propia",
+      "verdict": "OK",
+      "observed": "Revisión independiente de la base A y del escenario B sin perder sus datos."
+    },
+    {
+      "id": "T44",
+      "fisuras": [
+        "Y01"
+      ],
+      "title": "Cotejo igual o posterior al último localizador de toda la ficha",
+      "verdict": "OK",
+      "observed": {
+        "anterior_rechazado": true,
+        "mismo_día_válido": true,
+        "campos": [
+          "gate_risk",
+          "ev_area",
+          "legal_license",
+          "demandEvidence",
+          "ifmSource"
+        ],
+        "documento_futuro": "cotejo pendiente"
+      }
+    },
+    {
+      "id": "T45",
+      "fisuras": [
+        "LIVE"
+      ],
+      "title": "A y B actualizan en vivo sin perder el foco",
+      "verdict": "OK",
+      "observed": "A 67,0→66,9 y B 97,0→96,6 antes de salir del campo. Área techada se procesa sin cambiar ese índice."
+    },
+    {
+      "id": "T46",
+      "fisuras": [
+        "LIVE",
+        "H02"
+      ],
+      "title": "Simulación y resultado emitido de una ficha importada",
+      "verdict": "OK",
+      "observed": "Una importación v2 o v3 recalcula sin cotejo. El índice de expediente exige confirmación."
+    },
+    {
+      "id": "T47",
+      "fisuras": [
+        "LIVE",
+        "G05"
+      ],
+      "title": "La simulación conserva los controles de emisión y datos críticos",
+      "verdict": "OK",
+      "observed": "La simulación queda fuera de la emisión en CSV o PDF. Un dato crítico vacío la suspende."
+    },
+    {
+      "id": "T48",
+      "fisuras": [
+        "LIVE"
+      ],
+      "title": "Recálculo alternativo mediante evento change",
+      "verdict": "OK",
+      "observed": "Se probó una edición comunicada solo con el evento change."
+    },
+    {
+      "id": "T49",
+      "fisuras": [
+        "Z1",
+        "Z06"
+      ],
+      "title": "Sin cifra con seis condiciones pendientes en ambos HTML",
+      "verdict": "OK",
+      "observed": "Seis pendientes importadas. La cabecera y Diagnóstico muestran el estado y el área por persona cambia de 8,8 a 8,5 en ambos HTML."
+    },
+    {
+      "id": "T50",
+      "fisuras": [
+        "Z1",
+        "Y01"
+      ],
+      "title": "Una condición pendiente o fallida suspende ambas cifras",
+      "verdict": "OK",
+      "observed": "Índice emitido → localizador inválido → falla → simulación al subsanar → índice tras cotejo nuevo."
+    },
+    {
+      "id": "T51",
+      "fisuras": [
+        "Z1"
+      ],
+      "title": "Evidencia de las condiciones según fase y alcance",
+      "verdict": "OK",
+      "observed": "Se comprueban la evidencia proyectada, la operativa y la condición fuera de alcance documentada."
+    },
+    {
+      "id": "T52",
+      "fisuras": [
+        "Z1",
+        "Z05"
+      ],
+      "title": "El bloqueo alcanza intervalos, metas locales y emisión",
+      "verdict": "OK",
+      "observed": "Una condición pendiente prevalece sobre el cotejo y suspende los intervalos y las metas locales en ambas salidas."
+    },
+    {
+      "id": "T99",
+      "fisuras": [],
+      "title": "Uso local sin peticiones externas ni errores JavaScript",
+      "verdict": "OK",
+      "observed": {
+        "solicitudes_externas": 0,
+        "errores_JavaScript": 0
+      }
+    }
+  ]
+}

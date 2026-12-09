@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite la versión exacta del software utilizada."
+title: "Calculadora de habitabilidad VIS Perú"
+type: software
+version: "3.0.4"
+authors:
+  - family-names: "Torres Vanegas"
+    given-names: "Magdiel"
+    affiliation: "Estudios Axial Perú"
+    orcid: "https://orcid.org/0000-0002-7913-214X"
+keywords:
+  - "habitabilidad"
+  - "vivienda de interés social"
+  - "Perú"
+  - "simulación"
+  - "asequibilidad"
+license: "MIT"
+repository-code: "https://github.com/vanegasmagdiel/calculadora-habitabilidad-vis-peru"

@@ -1,0 +1,23 @@
+{
+  "title": "Calculadora de habitabilidad VIS Perú",
+  "description": "<p>Software piloto para reproducir los ejemplos hipotéticos A y B de habitabilidad residencial en el Perú. Incluye dos ediciones del motor v3.0.4, seis corridas con las mismas fichas, resultados agregados, scripts de las figuras y el procedimiento para reproducir los indicadores ENAHO 2025.</p><p>Pilot software for reproducing hypothetical residential habitability profiles A and B in Peru. Includes two builds of engine v3.0.4, six runs using the same profiles, aggregated results, figure scripts and instructions to reproduce the ENAHO 2025 indicators.</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Torres Vanegas, Magdiel",
+      "affiliation": "Estudios Axial Perú",
+      "orcid": "0000-0002-7913-214X"
+    }
+  ],
+  "version": "3.0.4",
+  "language": "spa",
+  "keywords": [
+    "habitabilidad",
+    "vivienda de interés social",
+    "Perú",
+    "simulación",
+    "asequibilidad"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
