@@ -31,8 +31,8 @@
       "sha256": "32e816c879b36f17d06dee31a4660217bf4bc739c16f2cf44c7d4fe66d09668b"
     },
     "LEEME.md": {
-      "bytes": 2685,
-      "sha256": "91d7faac1630adab642639f4f4c534173412a38f5e38887bb19da8a8535c377c"
+      "bytes": 2759,
+      "sha256": "09356fd347b746fcbafe92121a9184e5becd9ee1dcd618a0c8e5b35723ed0f6c"
     },
     "PLAN_DE_SOLUCIONES_VIS_v3_0_4.md": {
       "bytes": 3920,
@@ -50,17 +50,9 @@
       "bytes": 18146,
       "sha256": "c56281544c1bebd721e6479d1663020de4fea81bcb1ce197526a84e8f5ec5a99"
     },
-    "verificacion/T13_Diagnostico_impreso.pdf": {
-      "bytes": 58698,
-      "sha256": "17b741a6a259203d225a43909782beb31164ff5dbe6cee6e1814114d9f56e220"
-    },
     "verificacion/T52_A_condiciones_pendientes.csv": {
       "bytes": 15377,
       "sha256": "f808c12266a3c063c3dbd600fdb2242cd47d14e554da58b36b04050c2c6b6e33"
-    },
-    "verificacion/T52_A_condiciones_pendientes.pdf": {
-      "bytes": 50880,
-      "sha256": "a191e1d740603c2ddc2b3de64afabfb35771282093bde519b21e46afc92a3cfb"
     },
     "verificacion/reauditoria_integrada.json": {
       "bytes": 13220,
