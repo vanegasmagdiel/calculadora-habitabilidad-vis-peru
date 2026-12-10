@@ -23,6 +23,11 @@
       "identifier": "https://github.com/vanegasmagdiel/calculadora-habitabilidad-vis-peru/tree/f30caa3ddbf32081b861d38564cd8870c8642805",
       "relation": "isDerivedFrom",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/CF4HE",
+      "relation": "isDocumentedBy",
+      "scheme": "doi"
     }
   ],
   "license": "MIT",

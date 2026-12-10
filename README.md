@@ -15,6 +15,8 @@ Para regenerar figuras, instalar las dependencias con Python 3.12 y ejecutar `py
 
 ## Versionado y publicación
 
+La versión 3.0.4 se cita con el [DOI del software](https://doi.org/10.5281/zenodo.25024390). El [protocolo prospectivo registrado en OSF](https://doi.org/10.17605/OSF.IO/CF4HE) tiene su propio DOI.
+
 La ficha maestra `Ficha_Publicacion.json` alimenta CFF, Zenodo y la proyección pública del sitio. El titular aprobó MIT para el código, CC BY 4.0 para los materiales propios y la difusión íntegra de la presentación y del instructivo. Incorporar los identificadores efectivos, regenerar con `node tools/metadatos.mjs` y `node tools/reproducir.mjs --pages` y verificar el conjunto en el commit que se va a archivar. El software documentado en el manuscrito usa el motor v3.0.4. El protocolo y el manuscrito tienen ciclos de versión propios.
 
 Copyright Dr. Magdiel Torres Vanegas – 2026. Ver `DERECHOS_Y_PUBLICACION.md` para el inventario de revisión.

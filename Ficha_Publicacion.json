@@ -9,8 +9,8 @@
   "tagArchivado": "v3.0.4",
   "doiSoftware": "10.5281/zenodo.25024390",
   "doiConceptualSoftware": "10.5281/zenodo.25024389",
-  "doiProtocolo": null,
-  "urlRegistroOSF": null,
+  "doiProtocolo": "10.17605/OSF.IO/CF4HE",
+  "urlRegistroOSF": "https://osf.io/cf4he/overview",
   "doiResultados": null,
   "urlVisor": "https://vanegasmagdiel.github.io/calculadora-habitabilidad-vis-peru/",
   "licenciaCodigo": "MIT",
@@ -24,5 +24,5 @@
   "licenciaMaterialesPropios": "CC-BY-4.0",
   "financiamientoDeclarado": "La investigación no recibió financiamiento externo.",
   "doiArticulo": null,
-  "estadoProtocolo": "diseno-especificado-pendiente-cierre-del-marco"
+  "estadoProtocolo": "publicado"
 }
