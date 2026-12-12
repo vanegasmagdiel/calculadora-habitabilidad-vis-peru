@@ -1,0 +1,23 @@
+id,criterio,unidad,evidencia_existente_y_alcance,registro_para_validacion,resultado
+area,Área útil privativa por habitante,Vivienda y hogar,Sin superficie útil en el módulo 100,Plano cotejado y levantamiento útil privativo; padrón de ocupantes de la misma vivienda,m² útiles / residentes habituales
+occ,Ocupantes por dormitorio,Vivienda y hogar,ENAHO 100 P104A y 200 P204–P206 permiten construir un proxy con universos compatibles,Conteo de dormitorios utilizables y residentes habituales,Residentes / dormitorios utilizables
+priv,Privacidad y funcionalidad,Vivienda y hogar,P104A contextualiza cantidad de dormitorios,"Planta, entrevista y rúbrica de separaciones y usos",Rúbrica 0–50–100
+temp,Horas ocupadas en confort,Vivienda,Entrega Wasiymi identifica intervención; sin serie térmica del corpus,"Sensores calibrados, horario de ocupación y estación comparable",% de horas ocupadas dentro del criterio térmico definido
+light,Luz diurna suficiente,Vivienda,Planos documentales cuando existan; no miden iluminación,Medición por recinto y horario bajo protocolo común,% de recintos habitables que cumplen el criterio del piloto
+air,Ventilación verificada,Vivienda,Planos de ampliación PREVI orientan localización de vanos,Levantamiento de vanos operables y prueba por recinto,% de recintos con ventilación verificada
+noise,"Ruido, humedad y control ambiental",Vivienda,Materiales ENAHO P102–P103A son contexto,Inspección de humedad y medición de ruido durante el uso,Rúbrica 0–50–100
+waterh,Disponibilidad diaria de agua,Hogar y red,"ENAHO 100 P110C–P110C3, según salto de cuestionario",Bitácora de siete días y registro del prestador por fecha y conexión,Horas de servicio de la semana / 7
+service,Confiabilidad de instalaciones,Vivienda y red,"ENAHO P110, P111A y P1121 caracterizan acceso declarado",Pruebas funcionales y registro de incidencias de cada instalación,Rúbrica 0–50–100
+waste,Manejo seguro de residuos,Hogar y conjunto,Sin registro de operación en el módulo usado,"Ruta, frecuencia y observación de almacenamiento y recolección",Rúbrica 0–50–100
+park,Parque público operativo por usuario,Ámbito de servicio,"Documentos por etapa pueden acreditar previsión, no operación",Catastro de área abierta utilizable y padrón del ámbito servido,m² de parque público operativo / usuarios
+parkt,Tiempo a parque público,Hogar y ámbito,Cartografía orienta la localización,"Ruta real desde acceso, barreras y tiempo a pie",Minutos a parque operativo
+school,Tiempo a escuela pertinente,Hogar y ámbito,Expediente Collique contiene previsión por etapa,Ruta a escuela operativa del nivel pertinente,Minutos de recorrido
+health,Tiempo a atención primaria,Hogar y ámbito,Inventario local permite identificar establecimientos candidatos,Ruta y operación de atención primaria verificadas,Minutos de recorrido
+bus,Tiempo a transporte regular,Hogar y ámbito,Trazado vial es evidencia de localización,Cronometraje a parada con servicio regular verificado,Minutos de recorrido
+cap,Cobertura de equipamiento crítico,Ámbito de servicio,Collique aporta capacidad prevista contextual,Registro del operador y demanda no cubierta de la misma fase y cohorte,Plazas operativas disponibles / demanda no cubierta × 100
+burden,Carga de vivienda y servicios,Hogar,"ENAHO P105B y partidas P117 son componentes, no toda la carga","Contratos, recibos, cuota, mantenimiento e ingreso neto del mismo mes",Gasto habitacional / ingreso neto × 100; reportar movilidad aparte
+tenure,Seguridad de tenencia,Hogar,ENAHO P105A y P106A–B son declaraciones,Cotejo de titularidad o contrato y estabilidad del acceso,Rúbrica 0–50–100 y régimen de tenencia
+culture,Accesibilidad y pertinencia familiar,Vivienda y hogar,Tipologías de expediente y composición del hogar contextualizan,Auditoría de acceso y entrevista sobre adecuación al perfil del hogar,Rúbrica 0–50–100
+shared,Espacio colectivo usable e inclusivo,Conjunto,Huaycán aporta antecedentes de espacios colectivos,"Inventario funcional, acceso y observación de uso",Rúbrica 0–50–100
+voice,Participación y acuerdos,Hogar y conjunto,Huaycán aporta documentación de organización comunal,"Actas localizadas, participación reportada y verificación de acuerdos",Rúbrica 0–50–100
+upkeep,Gestión y mantenimiento barrial,Conjunto y red,Actos administrativos de entrega no cubren el mantenimiento posterior,"Responsables, presupuesto, partes de servicio y cumplimiento",Rúbrica 0–50–100
